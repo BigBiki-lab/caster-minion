@@ -194,11 +194,6 @@ h1{
     margin: 0 0 2rem 0;
   }
 }
-img {
-        height: 20vh;
-        width: 200px;
-}
-
         @media screen and (max-width: 600px) {
         .front .inner p{
     font-size: 1.2rem;
@@ -215,3 +210,105 @@ img {
     font-size: 1.6rem;
     }
        }
+
+h2 {
+   font-size: 3rem;
+     font-family: 'Montserrat';
+     font-weight: normal;
+     color: #2E1A47;
+     text-align: center;
+     margin-top: 20rem;
+     margin-bottom: 50rem;
+      @media screen and (max-width: 600px) {
+         font-size: 1.6rem;
+         }
+}
+
+h3 {
+   font-size: 2rem;
+     font-family: 'Montserrat';
+     font-weight: normal;
+     color: #2E1A47;
+     text-align: center;
+     margin-top: 20rem;
+     margin-left: 50px;
+     margin-right:50px;
+     @media screen and (max-width: 600px) {
+              font-size: 1.6rem;
+              }
+}
+
+.answer-box {
+  margin: 12px 0;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.answer-box summary {
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #f6f8fa;
+  transition: background 0.2s;
+  list-style: none;
+}
+
+.answer-box summary:hover {
+  background: #eaeef2;
+}
+
+.answer-box summary::-webkit-details-marker {
+  display: none;
+}
+
+.answer-box summary::after {
+  content: "▼";
+  float: right;
+  transition: transform 0.2s;
+}
+
+.answer-box[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.answer-content {
+  padding: 16px;
+  line-height: 1.5;
+}
+
+.answer-image {
+  display: block;
+  margin: 0 auto;
+  width: 70%;
+  height: auto;
+}
+
+summary {
+    font-size: 25px;
+    color: red;
+    margin-left: 30px;
+    margin-right: 30px;
+     @media (max-width: 800px){
+            font-size: 18px;
+            margin-left: 30px;
+            margin-right: 30px;
+            }
+        }
+
+         h5 {
+            text-align: center;
+            color: #3A5F0B;
+            font-size: 35px;
+            font-weight: normal;
+            margin-left: 100px;
+            margin-right: 100px;
+            margin-top: 50px;
+            margin-bottom: 10px;
+            @media (max-width: 800px){
+                font-size: 18px;
+                margin-left: 30px;
+                margin-right: 30px;
+                }
+            }
